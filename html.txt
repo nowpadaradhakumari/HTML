@@ -1,0 +1,27 @@
+<html>
+
+    <head>
+
+        <h1>This is my Sample HTML </h1>
+        <h2>This is my Sample HTML </h2>
+        <h3>This is my Sample HTML </h3>
+        <h4>This is my Sample HTML </h4>
+        <h5>This is my Sample HTML </h5>
+
+
+        <title>Nowpada</title>
+
+
+
+
+
+    </head>
+
+     <body>
+
+         This is my HTML Body Section
+
+      </body>
+
+</html>
+
